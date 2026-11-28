@@ -28,8 +28,8 @@ releases:
     chart: ../../charts/dakara
     values:
       - image:
-          repository: ghcr.io/japan7/dakara-server
-          tag: 1.10.0 # renovate
+          repository: ghcr.io/japan7/dakara-server-japan7
+          tag: jp7-stable@sha256:bd0695ed39b68836b34f095b50605b1f24bc4f6c6d24d2c6c5177d9e5447c40f # renovate
       - django:
           affinity:
             podAffinity:
