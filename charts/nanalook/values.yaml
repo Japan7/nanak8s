@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/japan7/nanalook
-  tag: main@sha256:f5df9c445b18d21d5e277d3c41713c7b5265dc9aee09c4500e2ad0c731640f3a
+  tag: main@sha256:ea22d7fb09c05330b479c8c290296f9824624d13e1f8e667d7dfdfc7943ac306
   pullPolicy: ""
 
 replicaCount: 1
