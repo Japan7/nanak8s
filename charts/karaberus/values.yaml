@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/japan7/karaberus
-  tag: master@sha256:72be6b1cc2058c3233d34a751647d6d7b42828f0f19f31f5b05ef789ea3efefd
+  tag: master@sha256:0882818111b0c9aa718b2cc83f4daa2848edc6263cb8955bc5991849c65a631c
   pullPolicy: ""
 
 replicaCount: 1
