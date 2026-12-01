@@ -1,7 +1,7 @@
 environments:
   prod:
     values:
-      - tag: 2026.11.14
+      - tag: 2026.12.01
       - tasks:
           enabled: true
       - affinity:
