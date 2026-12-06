@@ -16,7 +16,7 @@ repositories:
 releases:
   - name: argo-cd-valkey
     chart: valkey/valkey
-    version: 1.0.0
+    version: 1.1.0
   - name: argo-cd
     chart: argo/argo-cd
     version: 10.20.4

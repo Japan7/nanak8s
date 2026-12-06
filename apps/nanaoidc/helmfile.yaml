@@ -11,7 +11,7 @@ repositories:
 releases:
   - name: nanaoidc-valkey
     chart: valkey/valkey
-    version: 1.0.0
+    version: 1.1.0
     values:
       - persistence:
           enabled: true

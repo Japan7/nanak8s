@@ -23,7 +23,7 @@ releases:
           s3: {{ toYaml .Values.cnpg.s3 | nindent 12 }}
   - name: dakara-valkey
     chart: valkey/valkey
-    version: 1.0.0
+    version: 1.1.0
   - name: dakara
     chart: ../../charts/dakara
     values:
