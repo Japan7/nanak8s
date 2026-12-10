@@ -19,7 +19,7 @@ releases:
     version: 1.1.0
   - name: argo-cd
     chart: argo/argo-cd
-    version: 10.20.4
+    version: 10.20.6
     values:
       - redis:
           enabled: false
