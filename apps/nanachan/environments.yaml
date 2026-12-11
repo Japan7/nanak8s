@@ -32,7 +32,7 @@ environments:
       - nana.sops.yaml
   hachi:
     values:
-      - tag: sha-ff9e31c
+      - tag: sha-57d48f8
       - affinity: {}
     secrets:
       - ../globals.sops.yaml
