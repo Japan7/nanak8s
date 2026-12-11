@@ -34,7 +34,7 @@ environments:
       - prod.sops.yaml
   staging:
     values:
-      - tag: sha-f9f5159
+      - tag: sha-e45f985
       - tasks:
           enabled: false
       - affinity: {}
