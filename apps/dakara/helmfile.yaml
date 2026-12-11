@@ -29,7 +29,7 @@ releases:
     values:
       - image:
           repository: ghcr.io/japan7/dakara-server-japan7
-          tag: jp7-stable@sha256:2ac9072e65f389cb5563ec127882a53607e18cf1e2a765d2730b9d2bdcba021f # renovate
+          tag: jp7-stable@sha256:9592ca9476bb2e9afb42e16ccd3e4ed4077b98725f36b3337a1bd066094ca831 # renovate
       - django:
           affinity:
             podAffinity:
