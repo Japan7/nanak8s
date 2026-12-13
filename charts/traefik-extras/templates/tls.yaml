@@ -1,0 +1,15 @@
+# https://doc.traefik.io/traefik/security/tls-algorithms/#key-exchange-and-post-quantum-cryptography
+apiVersion: traefik.io/v1alpha1
+kind: TLSOption
+metadata:
+  name: default
+  labels:
+    {{- include "common.labels.standard" . | nindent 4 }}
+    app.kubernetes.io/component: extras
+    app.kubernetes.io/part-of: traefik
+spec:
+  minVersion: VersionTLS13
+  curvePreferences:
+    - X25519MLKEM768
+    - SecP256r1MLKEM768
+    - SecP384r1MLKEM1024
