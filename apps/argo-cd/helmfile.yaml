@@ -37,14 +37,14 @@ releases:
               - hosts:
                   - argocd.{{ .Values.domain }}
                 secretName: argocd.{{ .Values.domain }}-tls
-      # https://github.com/travisghansen/argo-cd-helmfile
+      # https://github.com/Japan7/argo-cd-helmfile
       - repoServer:
           volumes:
             - name: helmfile-cmp-tmp
               emptyDir: {}
           extraContainers:
             - name: helmfile-plugin
-              image: travisghansen/argo-cd-helmfile:v0.3.13 # renovate
+              image: ghcr.io/japan7/argo-cd-helmfile:master@sha256:f87996f1ed507d1ece7a775b3344eefcbce99ffc86a69614be467c97a3de370c # renovate
               command: ["/var/run/argocd/argocd-cmp-server"]
               env:
                 - name: SOPS_AGE_KEY
