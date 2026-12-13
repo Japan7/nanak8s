@@ -44,7 +44,7 @@ releases:
               emptyDir: {}
           extraContainers:
             - name: helmfile-plugin
-              image: ghcr.io/japan7/argo-cd-helmfile:master@sha256:f87996f1ed507d1ece7a775b3344eefcbce99ffc86a69614be467c97a3de370c # renovate
+              image: ghcr.io/japan7/argo-cd-helmfile:master@sha256:1dfb74ab96b0e082a54078990b0d413c2acfb17c9b7dea92668039902207ac78 # renovate
               command: ["/var/run/argocd/argocd-cmp-server"]
               env:
                 - name: SOPS_AGE_KEY
