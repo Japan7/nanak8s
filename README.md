@@ -125,7 +125,7 @@ curl -sfL https://get.k3s.io | sh -s - server --cluster-init
 
 ```sh
 export SOPS_AGE_KEY=<private_key>
-helmfile apply -f apps/argo-cd/helmfile.yaml -n argocd --set notifications.enabled=false
+helmfile apply -f apps/argo-cd/helmfile.yaml.gotmpl -n argocd --set notifications.enabled=false
 kubectl apply -f apps/bootstrap.yaml -n argocd
 ```
 
