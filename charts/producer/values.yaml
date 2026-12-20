@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/japan7/producer
-  tag: main@sha256:84048c90275f0deb0c5d079c57049e5c9e153694a4e5693d002503728f823bf5
+  tag: main@sha256:7f62f19a9fe1763caa702d7635049186cd5d01fd89a462fb01c10ae628ad6896
   pullPolicy: ""
 
 replicaCount: 1
