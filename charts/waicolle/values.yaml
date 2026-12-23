@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/japan7/waicolle-web
-  tag: main@sha256:16268b53b35f4d8351b48108fa49eae963c495e5446f95755b7fc81bdb85cb34
+  tag: main@sha256:39b787804db35361b206cbc699d8207fa5cac644c149d46e8e2fdd87fd69938b
   pullPolicy: ""
 
 replicaCount: 1
