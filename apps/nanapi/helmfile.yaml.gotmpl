@@ -58,6 +58,7 @@ releases:
           pathPrefix: "/{{ .Environment.Name }}"
           annotations:
             traefik.ingress.kubernetes.io/router.entrypoints: websecure
+            traefik.ingress.kubernetes.io/router.tls.options: "{{ .Values.traefik.namespace }}-tls12@kubernetescrd"
             cert-manager.io/cluster-issuer: letsencrypt
           extraTraefikMiddlewares:
             - "{{ .Values.traefik.namespace }}-compress@kubernetescrd"
