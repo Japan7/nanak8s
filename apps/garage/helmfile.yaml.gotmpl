@@ -36,6 +36,7 @@ releases:
           host: producer.{{ .Values.domain }}
           annotations:
             traefik.ingress.kubernetes.io/router.entrypoints: websecure
+            traefik.ingress.kubernetes.io/router.tls.options: "{{ .Values.traefik.namespace }}-tls12@kubernetescrd"
             traefik.ingress.kubernetes.io/router.middlewares: "{{ .Values.traefik.namespace }}-compress@kubernetescrd"
             cert-manager.io/cluster-issuer: letsencrypt
   - name: garage-extras
