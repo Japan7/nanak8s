@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/japan7/nanaoidc
-  tag: main@sha256:7ef61bec9bbf2a7af8699e16b917409ad203b5bbe6ad3ccdcf6f9b58a4800546
+  tag: main@sha256:74f48cb252b936a75a899639a4d01ec9a49097fb02399defd0334ac0408b5e6e
   pullPolicy: ""
 
 replicaCount: 1
